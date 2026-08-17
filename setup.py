@@ -3,7 +3,7 @@ from pathlib import Path
 
 setup(
     name = 'seano_formatter_qa_notes',
-    version = '2.0.2',
+    version = '2.0.3',
     author = 'Andrew Keller',
     author_email = 'andrew@kellerfarm.com',
     description = 'A Seano plugin that generates the QA Notes view',
@@ -26,6 +26,8 @@ setup(
         'Programming Language :: Python :: 3.10',
         'Programming Language :: Python :: 3.11',
         'Programming Language :: Python :: 3.12',
+        'Programming Language :: Python :: 3.13',
+        'Programming Language :: Python :: 3.14',
         'Topic :: Database',
         'Topic :: Database :: Database Engines/Servers',
         'Topic :: Database :: Front-Ends',
